@@ -1,0 +1,67 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "anton.helfer",
+	"name": "Antons Helfer",
+	"version": "v1.0.0",
+	"developer": "Anton",
+	"description": "Save-Erinnerung, Rage-Quit-Zaehler, Rekord-Konfetti, Tagesziel und Level-Notizen in einer Mod.",
+	"settings": {
+		"save-reminder": {
+			"type": "bool",
+			"default": true,
+			"name": "Save-Erinnerung",
+			"description": "Zeigt im Hauptmenue ein Popup, wenn du deinen Account laenger nicht gesichert hast."
+		},
+		"reminder-days": {
+			"type": "int",
+			"default": 3,
+			"min": 1,
+			"max": 30,
+			"name": "Erinnern nach (Tagen)",
+			"description": "Nach wie vielen Tagen ohne Speichern die Erinnerung kommt.",
+			"enable-if": "save-reminder"
+		},
+		"rage-quit-counter": {
+			"type": "bool",
+			"default": true,
+			"name": "Rage-Quit-Zaehler",
+			"description": "Zaehlt, wie oft du ein Level mitten im Versuch verlaesst."
+		},
+		"confetti": {
+			"type": "bool",
+			"default": true,
+			"name": "Rekord-Konfetti",
+			"description": "Konfetti und \"NEUER REKORD!\" bei einem neuen persoenlichen Rekord."
+		},
+		"daily-goal": {
+			"type": "bool",
+			"default": true,
+			"name": "Tagesziel",
+			"description": "Zeigt im Hauptmenue eine Leiste mit deinem Tagesziel."
+		},
+		"goal-type": {
+			"type": "string",
+			"default": "Versuche",
+			"one-of": ["Versuche", "Level geschafft"],
+			"name": "Art des Tagesziels",
+			"enable-if": "daily-goal"
+		},
+		"goal-amount": {
+			"type": "int",
+			"default": 200,
+			"min": 1,
+			"max": 10000,
+			"name": "Tagesziel (Anzahl)",
+			"enable-if": "daily-goal"
+		},
+		"level-notes": {
+			"type": "bool",
+			"default": true,
+			"name": "Level-Notizen",
+			"description": "Notizen-Knopf im Pausenmenue und im Levelmenue."
+		}
+	}
+}
