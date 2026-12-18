@@ -1,11 +1,21 @@
-# Antons Helfer
+# Antons Werkzeugkasten
 
-Fuenf Features in einer Mod:
+Viele praktische Helfer in einer Mod.
 
-- **Save-Erinnerung**: Popup im Hauptmenue, wenn du deinen Account laenger nicht gesichert hast.
-- **Rage-Quit-Zaehler**: Zaehlt, wie oft du ein Level mitten im Versuch verlaesst.
-- **Rekord-Konfetti**: Konfetti und "NEUER REKORD!" bei einem neuen persoenlichen Rekord.
-- **Tagesziel**: Leiste im Hauptmenue mit deinem Ziel fuer heute.
-- **Level-Notizen**: Notizen pro Level im Pausenmenue und im Levelmenue.
+**Im Level**
+- Info im Pausenmenue: Uhrzeit, Zeit im Level, Versuche und bester Lauf dieser Sitzung
+- Letzte Tode: bei wie viel Prozent du zuletzt gestorben bist
+- Zeit pro Level, angezeigt im Levelmenue
+- Pausen-Erinnerung (optional)
+
+**Hauptmenue**
+- Spielzeit heute und insgesamt
+- Weiterspielen-Knopf fuer das zuletzt geoeffnete Online-Level
+
+**Editor**
+- Live-Anzeige: Objekte, Bauzeit, Zeit seit dem letzten Speichern, Uhrzeit
+- Speicher-Erinnerung
+- Auto-Speichern (optional, in den Einstellungen einschalten)
+- Statistik im Editor-Pausenmenue
 
 Alles laesst sich in den Mod-Einstellungen ein- und ausschalten.

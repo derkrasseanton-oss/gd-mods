@@ -3,65 +3,122 @@
 	"gd": {
 		"win": "2.2091"
 	},
-	"id": "anton.helfer",
-	"name": "Antons Helfer",
+	"id": "anton.werkzeugkasten",
+	"name": "Antons Werkzeugkasten",
 	"version": "v1.0.0",
 	"developer": "Anton",
-	"description": "Save-Erinnerung, Rage-Quit-Zaehler, Rekord-Konfetti, Tagesziel und Level-Notizen in einer Mod.",
+	"description": "Viele praktische Helfer fuer Level, Hauptmenue und Editor.",
 	"settings": {
-		"save-reminder": {
+		"title-level": {
+			"type": "title",
+			"name": "Im Level"
+		},
+		"pause-info": {
 			"type": "bool",
 			"default": true,
-			"name": "Save-Erinnerung",
-			"description": "Zeigt im Hauptmenue ein Popup, wenn du deinen Account laenger nicht gesichert hast."
+			"name": "Info im Pausenmenue",
+			"description": "Uhrzeit, Zeit in diesem Level, Versuche und bester Lauf dieser Sitzung."
 		},
-		"reminder-days": {
+		"death-history": {
+			"type": "bool",
+			"default": true,
+			"name": "Letzte Tode anzeigen",
+			"description": "Zeigt im Pausenmenue, bei wie viel Prozent du zuletzt gestorben bist."
+		},
+		"death-history-count": {
 			"type": "int",
-			"default": 3,
-			"min": 1,
-			"max": 30,
-			"name": "Erinnern nach (Tagen)",
-			"description": "Nach wie vielen Tagen ohne Speichern die Erinnerung kommt.",
-			"enable-if": "save-reminder"
+			"default": 10,
+			"min": 3,
+			"max": 20,
+			"name": "Anzahl letzter Tode",
+			"enable-if": "death-history"
 		},
-		"rage-quit-counter": {
+		"level-time": {
 			"type": "bool",
 			"default": true,
-			"name": "Rage-Quit-Zaehler",
-			"description": "Zaehlt, wie oft du ein Level mitten im Versuch verlaesst."
+			"name": "Zeit pro Level",
+			"description": "Merkt sich, wie lange du jedes Level gespielt hast, und zeigt es im Levelmenue."
 		},
-		"confetti": {
+		"break-reminder": {
+			"type": "bool",
+			"default": false,
+			"name": "Pausen-Erinnerung",
+			"description": "Erinnert dich nach einer bestimmten Spielzeit an eine Pause."
+		},
+		"break-minutes": {
+			"type": "int",
+			"default": 60,
+			"min": 10,
+			"max": 300,
+			"name": "Pause nach (Minuten)",
+			"enable-if": "break-reminder"
+		},
+		"title-menu": {
+			"type": "title",
+			"name": "Hauptmenue"
+		},
+		"menu-playtime": {
 			"type": "bool",
 			"default": true,
-			"name": "Rekord-Konfetti",
-			"description": "Konfetti und \"NEUER REKORD!\" bei einem neuen persoenlichen Rekord."
+			"name": "Spielzeit anzeigen",
+			"description": "Zeigt unten im Hauptmenue, wie lange du heute und insgesamt gespielt hast."
 		},
-		"daily-goal": {
+		"continue-button": {
 			"type": "bool",
 			"default": true,
-			"name": "Tagesziel",
-			"description": "Zeigt im Hauptmenue eine Leiste mit deinem Tagesziel."
+			"name": "Weiterspielen-Knopf",
+			"description": "Ein Knopf im Hauptmenue, der das zuletzt gespielte Online-Level oeffnet."
 		},
-		"goal-type": {
+		"title-editor": {
+			"type": "title",
+			"name": "Editor"
+		},
+		"editor-hud": {
+			"type": "bool",
+			"default": true,
+			"name": "Editor-Anzeige",
+			"description": "Zeigt im Editor Objektanzahl, Bauzeit, Uhrzeit und wie lange nicht gespeichert wurde."
+		},
+		"editor-hud-position": {
 			"type": "string",
-			"default": "Versuche",
-			"one-of": ["Versuche", "Level geschafft"],
-			"name": "Art des Tagesziels",
-			"enable-if": "daily-goal"
+			"default": "Oben",
+			"one-of": ["Oben", "Unten"],
+			"name": "Position der Editor-Anzeige",
+			"enable-if": "editor-hud"
 		},
-		"goal-amount": {
-			"type": "int",
-			"default": 200,
-			"min": 1,
-			"max": 10000,
-			"name": "Tagesziel (Anzahl)",
-			"enable-if": "daily-goal"
-		},
-		"level-notes": {
+		"editor-save-reminder": {
 			"type": "bool",
 			"default": true,
-			"name": "Level-Notizen",
-			"description": "Notizen-Knopf im Pausenmenue und im Levelmenue."
+			"name": "Speicher-Erinnerung",
+			"description": "Meldung, wenn du im Editor laenger nicht gespeichert hast."
+		},
+		"save-reminder-minutes": {
+			"type": "int",
+			"default": 10,
+			"min": 2,
+			"max": 60,
+			"name": "Erinnern nach (Minuten)",
+			"enable-if": "editor-save-reminder"
+		},
+		"editor-autosave": {
+			"type": "bool",
+			"default": false,
+			"name": "Auto-Speichern",
+			"description": "Speichert dein Level im Editor automatisch, wie der Save-Knopf. Nicht waehrend des Testspielens."
+		},
+		"autosave-minutes": {
+			"type": "int",
+			"default": 5,
+			"min": 1,
+			"max": 60,
+			"name": "Auto-Speichern alle (Minuten)",
+			"enable-if": "editor-autosave"
+		},
+		"editor-pause-stats": {
+			"type": "bool",
+			"default": true,
+			"name": "Statistik im Editor-Pausenmenue",
+			"description": "Objekte, Bauzeit gesamt und Bauzeit dieser Sitzung."
 		}
 	}
 }
